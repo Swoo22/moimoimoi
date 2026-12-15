@@ -81,7 +81,7 @@ h1.name .l2{font-style:italic;padding-left:.42em}
 @media (max-width:820px){
   .hero{grid-template-columns:1fr;min-height:auto}
   .hero .pic{grid-column:1;min-height:0;height:66svh}
-  .hero .pic img{object-position:62% 18%!important}
+  .hero .pic img{object-position:var(--mpos,62% 18%)!important}
   .hero .pic::after{background:linear-gradient(0deg,var(--night) 4%,rgba(13,12,11,.55) 30%,rgba(13,12,11,0) 55%)}
   .hero .txt{grid-column:1;grid-row:2;padding-top:0;margin-top:-20svh}
   .hero .strip{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
@@ -435,7 +435,7 @@ function renderArtist(){
   const aboutPic = D.photos.find(p=>p.about) || D.photos[1] || {};
   $('#artist').innerHTML = `
   <section class="hero" id="top" style="padding:0">
-    <div class="pic">${img(hp,'', '')}</div>
+    <div class="pic" style="--mpos:${esc(hp.mpos||'62% 18%')}">${img(hp,'', '')}</div>
     <div class="txt">
       <div class="role fade"><span class="dot"></span><b>${esc(tx(D.role))}</b><span>${esc(tx(D.city))}</span></div>
       <h1 class="name fade d1"><span>${esc(D.first)}</span><span class="l2">${esc(D.last)}</span></h1>
