@@ -31,9 +31,9 @@ window.PROFILE = {
   /* Vidéos : aucune pour l’instant. Format : {t:{fr,en}, cat:{fr,en}, poster:{src}, src:"video.mp4" | embed:"https://player.vimeo.com/…"} */
   reels: [],
   photos: [
-    {src:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32%20(1).jpeg', thumb:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32%20(1).jpeg', hd:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32%20(1).jpeg', w:1280, h:853, pos:'8% 30%', mpos:'6% 22%', cat:{fr:'Portrait',en:'Headshot'}, hero:true, casting:true},
+    {src:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32%20(1).jpeg', thumb:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32%20(1).jpeg', hd:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32%20(1).jpeg', w:1280, h:853, pos:'8% 30%', mpos:'6% 22%', cat:{fr:'Portrait',en:'Headshot'}, casting:true},
     {src:'img/studio-nb.jpg', thumb:'img/studio-nb-s.jpg', hd:'img/studio-nb-hd.jpg', w:1543, h:1800, pos:'62% 20%', cat:{fr:'Noir & blanc',en:'Black & white'}},
-    {src:'img/portrait-cafe.jpg', thumb:'img/portrait-cafe-s.jpg', hd:'img/portrait-cafe-hd.jpg', w:1175, h:1800, pos:'50% 22%', cat:{fr:'Portrait',en:'Headshot'}, casting:true},
+    {src:'img/portrait-cafe.jpg', thumb:'img/portrait-cafe-s.jpg', hd:'img/portrait-cafe-hd.jpg', w:1175, h:1800, pos:'50% 22%', mpos:'45% 20%', cat:{fr:'Portrait',en:'Headshot'}, hero:true, casting:true},
     {src:'img/fumee-nb.jpg', thumb:'img/fumee-nb-s.jpg', hd:'img/fumee-nb-hd.jpg', w:1200, h:1800, pos:'50% 20%', cat:{fr:'Noir & blanc',en:'Black & white'}, about:true, casting:true},
     {src:'img/portrait-rue.jpg', thumb:'img/portrait-rue-s.jpg', hd:'img/portrait-rue-hd.jpg', w:1206, h:1800, pos:'50% 25%', cat:{fr:'Portrait',en:'Headshot'}, casting:true},
     {src:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32.jpeg', thumb:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32.jpeg', hd:'img/WhatsApp%20Image%202026-12-14%20at%2019.24.32.jpeg', w:1280, h:853, pos:'30% 30%', cat:{fr:'Portrait',en:'Headshot'}},
